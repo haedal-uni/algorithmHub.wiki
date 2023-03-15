@@ -38,3 +38,23 @@ class Solution {
 [삼각형의 완성조건 (1)](https://school.programmers.co.kr/learn/courses/30/lessons/120889)
 
 </details>
+
+<br>
+
+<details><summary>중앙값 구하기</summary>
+
+```java
+import java.util.Arrays;
+
+class Solution {
+    public int solution(int[] array) {
+        Arrays.sort(array);
+        return array[array.length >> 1];
+    }
+}
+```
+
+[중앙값 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/120811)
+
+</details>
+
