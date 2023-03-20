@@ -99,6 +99,61 @@ class Solution {
 
 <br>
 
+<details><summary>자릿수 더하기</summary>
+
+while문으로 돌리면 되는데 for문으로 돌려서 String으로 n의 길이 받아와서 돌려버렸다.
+while문 안의 로직은 똑같이 작성했으면서 코드를 좀더 길게 작성한게 흠이었다,,
+
+```java
+        while(n>0){
+            answer+=n%10;
+            n/=10;
+        }
+
+        return answer;
+    }
+```
+
+[자릿수 더하기](https://school.programmers.co.kr/learn/courses/30/lessons/120906)             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
 <details><summary></summary>
 
 []()             
