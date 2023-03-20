@@ -78,9 +78,23 @@ if (Objects.equals(s1[i], s2[j])){
 
 <br>
 
-<details><summary></summary>
+<details><summary>문자 반복 출력하기</summary>  
 
-[]()             
+```java
+class Solution {
+    public String solution(String my_string, int n) {
+        String answer = "";
+        String[] str = my_string.split("");
+        for(int i=0; i<my_string.length(); i++){
+            answer += str[i].repeat(n);
+        }
+        return answer;
+    }
+}
+```
+배열에 넣어서 `.repeat()`로 반복하면 되는구만
+
+[문자 반복 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/120825)             
 </details>
 
 <br>
