@@ -63,7 +63,9 @@ class Solution {
 <details><summary>배열의 유사도</summary> 
 
 처음엔 ==로 작성해서 이게 왜 틀린거지? 싶었는데
+
 문자열에서 ==를 이용하면 같은 객체인지 비교하고 문자열을 비교하지 않는다.
+
 equals 함수를 사용해야한다!
 
 *인텔리제이에선 알아서 바꿔주고 있었나보다,,
@@ -102,6 +104,7 @@ class Solution {
 <details><summary>자릿수 더하기</summary>
 
 while문으로 돌리면 되는데 for문으로 돌려서 String으로 n의 길이 받아와서 돌려버렸다.
+
 while문 안의 로직은 똑같이 작성했으면서 코드를 좀더 길게 작성한게 흠이었다,,
 
 ```java
