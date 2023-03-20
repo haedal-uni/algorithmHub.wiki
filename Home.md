@@ -60,7 +60,7 @@ class Solution {
 
 <br>
 
-<details><summary></summary>
+<details><summary>배열의 유사도</summary> 
 
 처음엔 ==로 작성해서 이게 왜 틀린거지? 싶었는데
 문자열에서 ==를 이용하면 같은 객체인지 비교하고 문자열을 비교하지 않는다.
@@ -73,7 +73,7 @@ import java.util.Objects;
 if (Objects.equals(s1[i], s2[j])){
 }
 ```
-[배열의 유사](https://school.programmers.co.kr/learn/courses/30/lessons/120903)             
+[배열의 유사도](https://school.programmers.co.kr/learn/courses/30/lessons/120903)             
 </details>
 
 <br>
