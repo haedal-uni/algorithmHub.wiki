@@ -129,7 +129,7 @@ String str = my_string.replaceAll("[^0-9]","");
 ```
 정규식을 알았다면 간단하게 끝났을 것 같다.
 
-정규식 관련 작성된 블로그[232. (java/자바) matches 정규식 (RegEx) 사용법 정리 - 특수문자 제거 및 지정 문자 허용](https://kkh0977.tistory.com/1098)
+정규식 관련 작성된 블로그 : [232. (java/자바) matches 정규식 (RegEx) 사용법 정리 - 특수문자 제거 및 지정 문자 허용](https://kkh0977.tistory.com/1098)
 
 [숨어있는 숫자의 덧셈 (1)](https://school.programmers.co.kr/learn/courses/30/lessons/120851)          
    
