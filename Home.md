@@ -161,9 +161,22 @@ class Solution {
 
 <br>
 
-<details><summary></summary>
+<details><summary>모음 제거</summary>
 
-[]()             
+나는 `replace()`로 fora문을 돌렸는데 replaceAll도 있다는 것을 잊지말자..!!
+```java
+class Solution {
+    public String solution(String my_string) {
+        String answer = "";
+
+        answer = my_string.replaceAll("[aeiou]", "");
+
+        return answer;
+    }
+}
+```
+[모음 제거](https://school.programmers.co.kr/learn/courses/30/lessons/120849) 
+            
 </details>
 
 <br>
