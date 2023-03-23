@@ -138,8 +138,8 @@ String str = my_string.replaceAll("[^0-9]","");
 <br>
 
 <details><summary>문자열 뒤집기</summary>
-
-reverse()가 떠올랐는데 어떻게 사용하는지 몰랐다.
+                     
+`reverse()`가 떠올랐는데 어떻게 사용하는지 몰랐다.
 
 StringBuilder를 사용하면 reverse를 사용할 수 있다.
 
