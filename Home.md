@@ -137,9 +137,26 @@ String str = my_string.replaceAll("[^0-9]","");
 
 <br>
 
-<details><summary></summary>
+<details><summary>문자열 뒤집기</summary>
 
-[]()             
+reverse()가 떠올랐는데 어떻게 사용하는지 몰랐다.
+
+StringBuilder를 사용하면 reverse를 사용할 수 있다.
+
+```java
+class Solution {
+    public String solution(String my_string) {
+        StringBuilder sb = new StringBuilder();
+        sb.append(my_string);
+        sb.reverse();
+
+        return sb.toString();
+    }
+}
+```
+
+[문자열 뒤집기](https://school.programmers.co.kr/learn/courses/30/lessons/120822)             
+
 </details>
 
 <br>
