@@ -2,7 +2,7 @@ Welcome to the algorithmHub wiki!
 
 #### 다른 사람들의 풀이 중에 신기하거나 이렇게 풀고 싶었는데 못했다거나 괜찮은 방법 등등 모음집
 
-<details><summary>배열 두배 만들기</summary>
+<details><summary>짝수 홀수 개수</summary>
 
 ```java
     public int[] solution(int[] num_list) {
@@ -14,7 +14,7 @@ Welcome to the algorithmHub wiki!
         return answer;
     }
 ```
-[배열 두배 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/120809)
+[짝수 홀수 개수](https://school.programmers.co.kr/learn/courses/30/lessons/120824)
 
 </details>
 
