@@ -181,9 +181,32 @@ class Solution {
 
 <br>
 
-<details><summary></summary>
+<details><summary>암호 해독</summary>
 
-[]()             
+다른 사람 풀이    
+```java
+    public String solution(String cipher, int code) {
+        String answer = "";
+        for(int i=code-1; i<cipher.length(); i+=code){
+            answer += cipher.substring(i, i+1);
+        }
+        return answer;
+    }
+```
+
+내 풀이      
+```java
+    public String solution(String cipher, int code) {
+        String answer = "";
+        for (int i=1; i<(cipher.length()/code)+1; i++){
+            answer += cipher.split("")[i*code -1];
+        }
+        return answer;
+    }
+```
+
+[암호 해독](https://school.programmers.co.kr/learn/courses/30/lessons/120892)       
+      
 </details>
 
 <br>
