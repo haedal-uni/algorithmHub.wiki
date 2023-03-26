@@ -211,9 +211,30 @@ class Solution {
 
 <br>
 
-<details><summary></summary>
+<details><summary>세균 증식</summary>
 
-[]()             
+나는 Math.pow()를 활용했는데 단순히 for문으로 해도 되는 문제였다..!!
+
+```java
+    public int solution(int n, int t) {
+        for(int i = 0; i < t; i++) {
+            n *= 2;
+        }
+        return n;
+    }
+```
+```java
+    public int solution(int n, int t) {
+        int answer = 0;
+
+        answer = n << t;
+
+        return answer;
+    }
+```
+
+[세균 증식](https://school.programmers.co.kr/learn/courses/30/lessons/120910)           
+   
 </details>
 
 <br>
