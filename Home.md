@@ -239,6 +239,47 @@ class Solution {
 
 <br>
 
+<details><summary>피자 나눠 먹기(2)</summary>
+
+```java
+    public int solution(int n) {
+        int answer = 1;
+
+        while(true){
+            if(6*answer%n==0) break;
+            answer++;
+        }
+
+        return answer;
+    }
+```
+[피자 나눠 먹기(2)](https://school.programmers.co.kr/learn/courses/30/lessons/120815)     
+        
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
+<details><summary></summary>
+
+[]()             
+</details>
+
+<br>
+
 <details><summary></summary>
 
 []()             
