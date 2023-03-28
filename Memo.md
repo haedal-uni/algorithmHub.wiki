@@ -3,12 +3,14 @@
 import java.lang.Math;
 Math.sqrt();
 ```
+<br>
 
 ### 제곱
 ```java
 import java.lang.Math;
 Math.pow();
 ```
+<br>
 
 ### 비트 쉬프트 연산자
 x << y : 정수 x의 각 비트를 y만큼 왼쪽으로 이동시킨다. (빈자리는 0으로 채워진다.)
@@ -30,3 +32,64 @@ for(int i=0; i<t; i++){
 }
 ```
 *[세균 증식](https://school.programmers.co.kr/learn/courses/30/lessons/120910/solution_groups?language=java) 
+
+<br>
+
+### 유클리드 호제법
+유클리드 호제법은 a>b인 경우에만 만족하기 때문에 a가 b보다 작을 경우 두 수의 값을 바꿔주는 if문 필요
+
+#### 최대공약수
+**반복문**
+```java
+  int gcd(int a, int b) { //최대공약수
+    while(b!=0) {
+      int r=a%b;
+      a=b;
+      b=r;
+    }
+    return a;
+  }
+```
+
+**재귀함수**
+```java
+//재귀함수 사용 - 구현이 간단, 코드 간결, 시간 복잡도 O(logN)
+int GCD(int a, int b) { //최대공약수 - 재귀함수 사용
+    if(a%b ==0) {
+        return b;
+    }
+    return GCD(b, a%b);
+}	
+```
+
+#### 최소공배수 구하기
+두 자연수 A,B의 최대공약수가 G, 최소공배수가 L일때              
+A= a*G, B=b*G (a,b는 서로소) 라고 하면              
+L=a*b*G              
+A*B=L*G              
+두개의 식이 성립. 이를 이용한다.              
+```java
+int lcm(int a, int b) { //최소공배수
+    //L=A*B/G
+    //0이 아닌 두 수의 곱 / 두 수의 최대 공약수
+    return a*b / gcd(a,b);
+}
+```
+
+[피자 나눠먹기(2)](https://school.programmers.co.kr/learn/courses/30/lessons/120815)
+```java
+class Solution {
+    public int GCD(int num1, int num2) {
+        if (num1 % num2 == 0)
+            return num2;
+        return GCD(num2, num1 % num2);
+    }
+
+    public int LCM(int num1, int num2) {
+        return num1 * num2 / GCD(num1, num2);
+    }
+
+    public int solution(int n) {
+        return LCM(n, 6) / 6;
+    }
+```
