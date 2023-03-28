@@ -3,14 +3,14 @@
 import java.lang.Math;
 Math.sqrt();
 ```
-<br>
+<br><br><br>
 
 ### 제곱
 ```java
 import java.lang.Math;
 Math.pow();
 ```
-<br>
+<br><br><br>
 
 ### 비트 쉬프트 연산자
 x << y : 정수 x의 각 비트를 y만큼 왼쪽으로 이동시킨다. (빈자리는 0으로 채워진다.)
@@ -33,7 +33,7 @@ for(int i=0; i<t; i++){
 ```
 *[세균 증식](https://school.programmers.co.kr/learn/courses/30/lessons/120910/solution_groups?language=java) 
 
-<br>
+<br><br><br>
 
 ### 유클리드 호제법
 유클리드 호제법은 a>b인 경우에만 만족하기 때문에 a가 b보다 작을 경우 두 수의 값을 바꿔주는 if문 필요
