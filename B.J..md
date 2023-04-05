@@ -46,6 +46,9 @@ s.pop(); // 스택의 가장 위의 값 빼고 출력하기
 s.size(); // 스택의 크기
 s.peek(); // 스택의 가장 위의 값 조회
 ```
+[Stack 관련 다양한 풀이 blog](https://st-lab.tistory.com/177)           
+
+<br><br>
 
 ### Queue
 ```java
@@ -65,6 +68,8 @@ queue.clear(); // 큐 비우기
 queue.peek(); // 비어있을 경우 null 반환
 queue.element(); // Queue가 비어있으면 NoSuchElementException 에러가 출력
 ```
+[큐 2 문제 관련 다양한 풀이 blog](https://st-lab.tistory.com/186)            
+[요세푸스 문제 관련 다양한 풀이 blog](https://st-lab.tistory.com/197)            
 
 <br><br>
 
