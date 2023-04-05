@@ -63,7 +63,7 @@ queue.clear(); // 큐 비우기
 
 // 검사(큐의 맨 앞에 있는 값 반환)
 queue.peek(); // 비어있을 경우 null 반환
-queue.element(); Queue가 비어있으면 NoSuchElementException 에러가 출력
+queue.element(); // Queue가 비어있으면 NoSuchElementException 에러가 출력
 ```
 
 <br><br>
