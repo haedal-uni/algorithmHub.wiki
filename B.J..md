@@ -65,3 +65,30 @@ queue.clear(); // 큐 비우기
 queue.peek(); // 비어있을 경우 null 반환
 queue.element(); Queue가 비어있으면 NoSuchElementException 에러가 출력
 ```
+
+<br><br>
+
+### Heap
+```java
+import java.util.PriorityQueue; //import
+
+//정수형 priorityQueue 선언 (우선순위가 낮은 숫자 순) 최소힙
+PriorityQueue<Integer> priorityQueue = new PriorityQueue<>();
+
+//정수형 priorityQueue 선언 (우선순위가 높은 숫자 순) 최대힙
+PriorityQueue<Integer> priorityQueue = new PriorityQueue<>(Collections.reverseOrder());
+```
+
+```java
+priorityQueue.add(1);     // priorityQueue 값 1 추가
+priorityQueue.offer(2);   // priorityQueue 값 2 추가
+
+priorityQueue.poll();       // priorityQueue에 첫번째 값을 반환하고 제거 비어있다면 null
+priorityQueue.remove();     // priorityQueue에 첫번째 값 제거. 비어있으면 에러
+priorityQueue.clear();      // priorityQueue에 초기화
+
+
+// 첫번째 값을 반환만 하고 제거 하지는 않는다.
+priorityQueue.peek();       // 비어있다면 null을 반환
+priorityQueue.element();       // 비어있으면 예외 발생
+```
