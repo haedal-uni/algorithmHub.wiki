@@ -50,16 +50,15 @@ s.peek(); // 스택의 가장 위의 값 조회
 ### Queue
 ```java
 Deque<Integer> queue = new LinkedList<>();
-추가(enqueue) : queue.offer(값);
-추가(enqueue) : queue.add(값);
-큐가 꽉 차서 추가할 수 없는 경우에는 에러가 출력
+// 값 넣기
+queue.offer(i);
+queue.add(i); // 큐가 꽉 차서 추가할 수 없는 경우에는 에러가 출력
 
-삭제(dequeue) : queue.remove();
-삭제(dequeue) : queue.poll();
-값을 반환하고 제거. 큐가 비어있으면 null을 반환
+// 삭제
+queue.remove();
+queue.poll(); // 값을 반환하고 제거. 큐가 비어있으면 null을 반환
 
-검사 : queue.peek();
-검사 : queue.element();
-다음에 출력될 값을 확인
-Queue에서 다 뽑아내거나 Queue가 비어있으면 에러가 출력
+// 검사
+queue.peek();
+queue.element(); Queue가 비어있으면 에러가 출력
 ```
