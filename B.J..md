@@ -49,16 +49,18 @@ s.peek(); // 스택의 가장 위의 값 조회
 
 ### Queue
 ```java
-Deque<Integer> queue = new LinkedList<>();
+Queue<Integer> queue = new LinkedList<>();
 // 값 넣기
 queue.offer(i);
-queue.add(i); // 큐가 꽉 차서 추가할 수 없는 경우에는 에러가 출력
+queue.add(i); // 큐가 꽉 차서 추가할 수 없는 경우에는 IllegalStateException 에러가 출력
 
-// 삭제
-queue.remove();
-queue.poll(); // 값을 반환하고 제거. 큐가 비어있으면 null을 반환
+// 삭제(큐 맨 앞에 있는 값 반환 후 삭제)
+queue.remove(); // 큐가 비어있으면 NoSuchElementException 에러 발
+queue.poll(); // 큐가 비어있으면 null을 반환
 
-// 검사
-queue.peek();
-queue.element(); Queue가 비어있으면 에러가 출력
+queue.clear(); // 큐 비우기 
+
+// 검사(큐의 맨 앞에 있는 값 반환)
+queue.peek(); // 비어있을 경우 null 반환
+queue.element(); Queue가 비어있으면 NoSuchElementException 에러가 출력
 ```
