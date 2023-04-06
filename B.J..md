@@ -97,3 +97,32 @@ priorityQueue.clear();      // priorityQueue에 초기화
 priorityQueue.peek();       // 비어있다면 null을 반환
 priorityQueue.element();       // 비어있으면 예외 발생
 ```
+<br><br>
+
+### factorial
+return 값을 int로 설정하고 20을 실행시켰더니 음수가 나왔다.
+
+[검색](https://cloudstudying.kr/questions/338)을 해보니 
+
+int형 변수의 표현 범위는 한정적인데 팩토리얼의 값이 너무 큰 경우,
+
+int 변수가 나타낼 수 있는 한계치를 넘어서게 된다. 
+
+이때 음수 또는 0이 나오게 되며 이러한 현상을 오버플로우(overflow)라고 한다.
+
+그래서 Long으로 수정을 했다.
+```java
+public class Main {
+    public static void main(String[] args) throws IOException {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        System.out.println(factorial(Integer.parseInt(br.readLine())));
+    }
+    public static Long factorial(int n){
+        if (n<2){
+            return 1L;
+        }else{
+            return n*factorial(n-1);
+        }
+    }
+}
+```
