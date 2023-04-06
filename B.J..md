@@ -101,7 +101,7 @@ priorityQueue.element();       // 비어있으면 예외 발생
 
 ### 재귀 함수(Recursion)
 ```java
-// 피보나치 수열
+// 피보나치 수열 f(N) = f(N - 1) + f(N - 2)
 public static int fibonacci(int n) {
     if (n<2) {
         return n;
