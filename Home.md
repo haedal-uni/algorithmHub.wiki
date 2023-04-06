@@ -94,7 +94,7 @@ class Solution {
     }
 }
 ```
-배열에 넣어서 `.repeat()`로 반복하면 되는구만
+String의 `.repeat()`로 반복하면 되는구만
 
 [문자 반복 출력하기](https://school.programmers.co.kr/learn/courses/30/lessons/120825)             
 </details>
