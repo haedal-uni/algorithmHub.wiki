@@ -197,9 +197,9 @@ public class Main {
 <br>
 
 ### DFS : 깊이 우선 탐색
-탐색할 2차원 배열 또는 그래프
-방문처리를 하기 위한 boolean type 
-Stack 자료 구조 또는 재귀 함수
+- 탐색할 2차원 배열 또는 그래프
+- 방문처리를 하기 위한 boolean type 
+- Stack 자료 구조 또는 재귀 함수
 
   | DFS | BFS
 -- | -- | --
