@@ -187,20 +187,12 @@ public class Main {
 }
 ```
 <br><br>
+## 그래프 탐색
+하나의 정점으로부터 시작하여 차례대로 모든 정점들을 한 번씩 방문하는 것     
 
-### BFS : 너비 우선 탐색
-
-- 탐색할 2차원 배열 또는 그래프
-- 방문처리를 하기 위한 boolean type 
-- Queue 자료 구조
-
-<br>
-
-### DFS : 깊이 우선 탐색
-- 탐색할 2차원 배열 또는 그래프
-- 방문처리를 하기 위한 boolean type 
-- Stack 자료 구조 또는 재귀 함수
-
+ex) 특정 도시에서 다른 도시로 갈 수 있는지 없는지,      
+전자 회로에서 특정 단자와 단자가 서로 연결되어 있는지    
+    
   | DFS | BFS
 -- | -- | --
 동작 원리 | 스택 | 큐
@@ -209,4 +201,201 @@ public class Main {
 DFS - 재귀, stack 자료 구조 활용               
 
 BFS - Queue 자료 구조 활용
+
+<br>
+
+### BFS : 너비 우선 탐색
+루트 노드(혹은 다른 임의의 노드)에서 시작해서 인접한 노드를 먼저 탐색하는 방법
+
+시작 정점으로부터 가까운 정점을 먼저 방문하고 멀리 떨어져 있는 정점을 나중에 방문하는 순회 방법이다.
+
+즉, 깊게(deep) 탐색하기 전에 넓게(wide) 탐색하는 것이다.
+
+사용하는 경우: 두 노드 사이의 최단 경로 혹은 임의의 경로를 찾고 싶을 때 이 방법을 선택한다.
+
+- 탐색할 2차원 배열 또는 그래프
+- 방문처리를 하기 위한 boolean type 
+- Queue 자료 구조
+
+<br>
+
+- BFS는 재귀적으로 동작하지 않는다.
+- 그래프 탐색의 경우 어떤 노드를 방문했었는지 여부를 반드시 검사 해야 한다.
+- 이를 검사하지 않을 경우 무한루프에 빠질 위험이 있다.
+- BFS는 방문한 노드들을 차례로 저장한 후 꺼낼 수 있는 자료 구조인 큐(Queue)를 사용한다.
+  즉, 선입선출(FIFO) 원칙으로 탐색
+  일반적으로 큐를 이용해서 반복적 형태로 구현하는 것이 가장 잘 동작한다.
+
+
+<details><summary>code</summary>
+
+```java
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.LinkedList;
+import java.util.StringTokenizer;
+
+public class Main1 {
+    static ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
+    static int visited[];
+    static int cnt;
+
+    public static void main(String[] args) throws IOException {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        StringTokenizer st = new StringTokenizer(br.readLine(), " ");
+
+        int n = Integer.parseInt(st.nextToken());
+        int m = Integer.parseInt(st.nextToken());
+        int r = Integer.parseInt(st.nextToken());
+
+        visited = new int[n + 1];
+
+        for (int i = 0; i < n + 1; i++) {
+            graph.add(new ArrayList<>());
+        }
+
+        // 리스트에 노드와 연결된 노드번호들을 저장하기
+        while (m-- > 0) {
+            st = new StringTokenizer(br.readLine(), " ");
+            int u = Integer.parseInt(st.nextToken());
+            int v = Integer.parseInt(st.nextToken());
+
+            graph.get(u).add(v);
+            graph.get(v).add(u);
+        }
+
+        // 오름차순 정렬
+        for (int i = 1; i < graph.size(); i++) {
+            Collections.sort(graph.get(i));
+        }
+
+        cnt = 1;
+        bfs(r);
+
+        for (int i = 1; i < visited.length; i++) {
+            sb.append(visited[i]).append("\n");
+        }
+        System.out.println(sb);
+    }
+
+    private static void bfs(int node) {
+        visited[node] = cnt;
+        LinkedList<Integer> queue = new LinkedList<>();
+        queue.offer(node);
+
+        while (!queue.isEmpty()) {
+            int num = queue.poll();
+            for (int i = 0; i < graph.get(num).size(); i++) {
+                int newNode = graph.get(num).get(i);
+                if (visited[newNode] == 0) {
+                    cnt++;
+                    visited[newNode] = cnt;
+                    queue.offer(newNode);
+                }
+            }
+        }
+    }
+}
+```
+
+</details>
+
+<br>
+
+
+### DFS : 깊이 우선 탐색
+깊이 우선 탐색(DFS)는 루트 노드나 임의의 노드에서 시작하여 최대한 깊숙히 들어가서 탐색한 후     
+다시 원점으로 돌아가 다른 루트로 탐색하는 방식이다.
+
+즉, 다음 노드로 넘어가기 전에 해당 노드의 분기에 대해 완전 탐색을 하는 방식이다.
  
+- 탐색할 2차원 배열 또는 그래프
+- 방문처리를 하기 위한 boolean type 
+- Stack 자료 구조 또는 재귀 함수
+
+<br>
+
+- 미로 탐색시 한 방향으로 갈 수 있을 때까지 계속 탐색.      
+  막다른 곳에 도달하면 막다른 길에 대한 표식을 남기고 가장 가까운 갈림길로 돌아와 다시 탐색을 진행.     
+  이러한 방법으로 갈림길을 순차적으로 탐색하여 목적지까지의 경로를 구함.       
+- 넓게(Breadth) 탐색하기 전에 깊게(Depth) 탐색함
+- 모든 노드를 방문하고자 하는 경우에 사용
+- 자기 자신을 호출하는 순환 알고리즘의 형태 (재귀호출)
+- 노드 방문 여부를 반드시 검사해야 함.           
+  이렇게 하지 않을 경우 무한 루프에 빠질 위험이 있음
+
+<details><summary>code</summary>
+
+```java
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.StringTokenizer;
+
+public class Main {
+    static int cnt;
+    static int[] visited;
+    static ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
+
+    public static void main(String[] args) throws IOException {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder sb = new StringBuilder();
+        StringTokenizer st;
+
+        st = new StringTokenizer(br.readLine(), " ");
+        int n = Integer.parseInt(st.nextToken());
+        int m = Integer.parseInt(st.nextToken());
+        int r = Integer.parseInt(st.nextToken());
+
+        visited = new int[n + 1];
+
+        // 그래프 초기화
+        for (int i = 0; i <= n; i++) {
+            graph.add(new ArrayList<>());
+        }
+        // list에 값 저장
+        for (int i = 0; i < m; i++) {
+            st = new StringTokenizer(br.readLine(), " ");
+            int u = Integer.parseInt(st.nextToken());
+            int v = Integer.parseInt(st.nextToken());
+
+            graph.get(u).add(v);
+            graph.get(v).add(u);
+        }
+
+        for (int i = 1; i <= n; i++) {// sort
+            Collections.sort(graph.get(i));
+        }
+
+        cnt = 1;
+        dfs(r);
+
+        for (int i = 1; i < visited.length; i++) {
+            sb.append(visited[i]).append("\n");
+        }
+        System.out.println(sb);
+    }
+
+    private static void dfs(int node) {
+        visited[node] = cnt;
+
+        for (int i = 0; i < graph.get(node).size(); i++) {
+            int newNode = graph.get(node).get(i);
+
+            if (visited[newNode] == 0) {
+                cnt++;
+                dfs(newNode);
+            }
+        }
+    }
+}
+
+```
+
+</details>
