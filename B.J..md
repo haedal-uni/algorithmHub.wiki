@@ -226,6 +226,31 @@ BFS - Queue 자료 구조 활용
   즉, 선입선출(FIFO) 원칙으로 탐색            
   일반적으로 큐를 이용해서 반복적 형태로 구현하는 것이 가장 잘 동작한다.             
  
+```java
+    public static void bfs(int n){
+        queue.offer(n);
+        visited[n] = count;
+        while (!queue.isEmpty()){
+            System.out.println("queue : " + queue);
+            int x = queue.poll();
+            System.out.println(" ");
+            System.out.println("x : " + x);
+            System.out.println(graph.get(x));
+            System.out.println("size : " + graph.get(x).size());
+            System.out.println("count : " + count);
+            System.out.println(" ");
+            for(int i=0; i<graph.get(x).size(); i++){
+                int node = graph.get(x).get(i);
+                if(visited[node] == 0){
+                    count++;
+                    visited[node]=count;
+                    queue.offer(node);
+                }
+            }
+        }
+    }
+```
+![image](https://user-images.githubusercontent.com/74857364/231470841-6b1b0ebd-9f15-4da2-9166-69545a513e3e.png)
 
 <details><summary>code</summary>
 
