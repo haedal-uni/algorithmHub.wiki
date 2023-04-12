@@ -206,6 +206,7 @@ public class Main {
 동작 원리 | 스택 | 큐
 구현 방법 | 재귀 함수 또는 스택 자료구조 이용 | 큐 자료구조 이용
 
-DFS - 재귀, stack 자료 구조 활용
+DFS - 재귀, stack 자료 구조 활용               
+
 BFS - Queue 자료 구조 활용
  
