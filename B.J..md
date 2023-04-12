@@ -225,7 +225,23 @@ BFS - Queue 자료 구조 활용
 - BFS는 방문한 노드들을 차례로 저장한 후 꺼낼 수 있는 자료 구조인 큐(Queue)를 사용한다.            
   즉, 선입선출(FIFO) 원칙으로 탐색            
   일반적으로 큐를 이용해서 반복적 형태로 구현하는 것이 가장 잘 동작한다.             
- 
+
+<br>
+
+LinkedList로 작성했더니 시간초과가 되서 ArrayList로 작성했더니 통과가 됐다.                  
+그래서 그 둘의 차이가 엄청 큰가 하고 찾아봤다.                 
+
+LinkedList의 경우 index로 접근하면 0부터 시작해서 찾기 때문에                
+for문을 사용하면 엄청난 시간적 손실이 나서 시간초과가 난다. (foreach를 사용하면 통과가 된다.)              
+             
+for문을 사용해서 ArrayList로 작성했더니 통과된건가보다.                          
+[Java8로 풀 때 뭔짓을 다 해도 시간초과가 난다면](https://www.acmicpc.net/board/view/111812)   
+
+ArrayList는 순차적으로 요소 추가에서 LinkedList 보다 2배 정도 빠르고           
+LinkedList는 중간 요소 삽입에서 ArrayList보다 10배 정도 빠르다고 하니                    
+이 문제의 경우 중간에 요소 삽입 없이 인접 리스트 추가만 하면 되는거니              
+ArrayList가 LinkedList보다 시간적으로 유리해서 그런 것 같다고 한다.                 
+
 ```java
     public static void bfs(int n){
         queue.offer(n);
