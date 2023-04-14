@@ -263,9 +263,15 @@ BFS - Queue 자료 구조 활용
 
 <br>
 
-LinkedList로 작성했더니 시간초과가 되서 ArrayList로 작성했더니 통과가 됐다.                  
+LinkedList로 작성했더니 시간초과가 되서 ArrayList로 작성했더니 통과가 됐다.    
+              
 그래서 그 둘의 차이가 엄청 큰가 하고 찾아봤다.                  
 `static List<PriorityQueue<Integer>> graph = new ArrayList<>();`
+
+arrayList는 Sequential Access라서 3번쨰 수를 찾으라고 하면 한번에 찾는데            
+LinkedList는 random Access라서 0부터 시작해서 찾으니깐 O(n)이 걸리는 것                  
+[blog](https://haedal-uni.github.io/posts/Array/#%EB%9E%9C%EB%8D%A4-%EC%A0%91%EA%B7%BC%EA%B3%BC-%EC%88%9C%EC%B0%A8%EC%A0%81-%EC%A0%91%EA%B7%BC)
+
 
 LinkedList의 경우 index로 접근하면 0부터 시작해서 찾기 때문에                
 for문을 사용하면 엄청난 시간적 손실이 나서 시간초과가 난다. (foreach를 사용하면 통과가 된다.)              
