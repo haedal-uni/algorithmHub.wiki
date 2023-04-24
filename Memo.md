@@ -93,3 +93,32 @@ class Solution {
         return LCM(n, 6) / 6;
     }
 ```
+<br><br><br>
+
+### 정렬
+```java
+int[] a = {2, 4 , 3};
+
+Arrays.sort(a);
+Arrays.sort(a, Comparator.reverseOrder());
+```
+```java
+List<String> a = new ArrayList<>(); //"C", "A", "B", "a"
+Collections.sort(list); // 오름차순 [A, B, C, a]
+Collections.sort(list, Collections.reverseOrder()); // 내림차순 [a, C, B, A]
+Collections.sort(list, String.CASE_INSENSITIVE_ORDER); // 대소문자 구분없이 오름차순 [a, A, B, C]
+Collections.sort(list, Collections.reverseOrder(String.CASE_INSENSITIVE_ORDER)); // 대소문자 구분없이 내림차순 [C, B, a, A]
+   
+// java 8 이후
+// 오름차순으로 정렬
+list.sort(Comparator.naturalOrder()); // [A, B, C, a]
+ 
+// 내림차순으로 정렬
+list.sort(Comparator.reverseOrder()); // [a, C, B, A]
+        
+// 대소문자 구분없이 오름차순 정렬
+list.sort(String.CASE_INSENSITIVE_ORDER); // [a, A, B, C]
+        
+// 대소문자 구분없이 내림차순 정렬
+list.sort(Collections.reverseOrder(String.CASE_INSENSITIVE_ORDER));  // [C, B, a, A]
+```
