@@ -259,9 +259,23 @@ class Solution {
 
 <br>
 
-<details><summary></summary>
+<details><summary>배열 복</summary>
 
-[]()             
+```java
+import java.util.*;
+
+class Solution {
+    public int[] solution(int[] num_list, int n) {
+        int[] answer = {};
+        answer = Arrays.copyOfRange(num_list,0,n);
+        return answer;
+    }
+}
+```
+Arrays.copyOf(원본배열, 복사할 길이);                       
+Arrays.copyOfRange(원본배열, 복사할 시작 인덱스, 복사할 끝 인덱스);      
+ 
+[n 번째 원소까지](https://school.programmers.co.kr/learn/courses/30/lessons/181889)             
 </details>
 
 <br>
