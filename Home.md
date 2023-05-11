@@ -259,7 +259,7 @@ class Solution {
 
 <br>
 
-<details><summary>배열 복</summary>
+<details><summary>배열 복사</summary>
 
 ```java
 import java.util.*;
