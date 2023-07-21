@@ -122,3 +122,20 @@ list.sort(String.CASE_INSENSITIVE_ORDER); // [a, A, B, C]
 // 대소문자 구분없이 내림차순 정렬
 list.sort(Collections.reverseOrder(String.CASE_INSENSITIVE_ORDER));  // [C, B, a, A]
 ```
+
+<br><br><br>
+
+### List
+```java
+for(int i=0; i<delete_list.length; i++){
+    if(list.contains(delete_list[i])){
+        list.remove(Integer.valueOf(delete_list[i]));
+    }
+}
+```
+list에서 특정 값을 삭제할 때 String은 바로 remove("값")을 작성하면 되지만
+
+Integer인 경우 reomve(delete_list[i])로 하게 되면 index로 파악을 해버린다.
+
+그래서 Integer.valueOf를 붙여줘서 해당 값이라고 표현하는 것 같다.
+
