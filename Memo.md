@@ -126,6 +126,30 @@ list.sort(Collections.reverseOrder(String.CASE_INSENSITIVE_ORDER));  // [C, B, a
 <br><br><br>
 
 ### List
+[배열의 원소 삭제하기](https://school.programmers.co.kr/learn/courses/30/lessons/181844)
+
+```java
+import java.util.*;
+class Solution {
+    public int[] solution(int[] arr, int[] delete_list) {
+        List<Integer> list = new ArrayList<>();
+        for(int i=0; i<arr.length; i++){
+            list.add(arr[i]);
+        }
+        for(int i=0; i<delete_list.length; i++){
+            if(list.contains(delete_list[i])){
+                list.remove(Integer.valueOf(delete_list[i]));
+            }
+        }
+        int[] answer = new int[list.size()];
+        for(int i=0; i<list.size(); i++){
+            answer[i] = list.get(i);
+        }
+        return answer;
+    }
+}
+```
+
 ```java
 for(int i=0; i<delete_list.length; i++){
     if(list.contains(delete_list[i])){
@@ -133,9 +157,9 @@ for(int i=0; i<delete_list.length; i++){
     }
 }
 ```
-list에서 특정 값을 삭제할 때 String은 바로 remove("값")을 작성하면 되지만
+list에서 특정 값을 삭제할 때 String은 바로 `remove("값")`을 작성하면 되지만
 
-Integer인 경우 reomve(delete_list[i])로 하게 되면 index로 파악을 해버린다.
+Integer인 경우 `reomve(delete_list[i])`로 하게 되면 index로 파악을 해버린다.
 
-그래서 Integer.valueOf를 붙여줘서 해당 값이라고 표현하는 것 같다.
+그래서 `Integer.valueOf()`를 붙여줘서 해당 값이라고 표현하는 것 같다.
 
