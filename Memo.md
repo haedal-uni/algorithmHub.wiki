@@ -163,3 +163,6 @@ Integer인 경우 `reomve(delete_list[i])`로 하게 되면 index로 파악을 �
 
 그래서 `Integer.valueOf()`를 붙여줘서 해당 값이라고 표현하는 것 같다.
 
+<br><br>
+
+`int[][] array = {{1, 2, 3}, {4, 5, 6}};`
