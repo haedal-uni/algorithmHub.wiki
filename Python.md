@@ -9,3 +9,11 @@ ex)
 `names[::5]`에서는 `::`부분이 간격을 나타낸다.          
 
 `names[1:8:2]`는 1번 인덱스부터 7번 인덱스까지 2번 간격으로 슬라이싱한다.   
+
+<br><br><br><br>
+
+```py
+def solution(flo):
+    answer = int (flo)
+    return answer
+```
