@@ -12,6 +12,8 @@ ex)
 
 <br><br><br><br>
 
+실수 → 정수
+
 ```py
 def solution(flo):
     answer = int (flo)
