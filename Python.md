@@ -10,7 +10,7 @@ ex)
 
 `names[1:8:2]`는 1번 인덱스부터 7번 인덱스까지 2번 간격으로 슬라이싱한다.   
 
-<br><br><br><br>
+<br><br><br>
 
 실수 → 정수
 
@@ -19,3 +19,9 @@ def solution(flo):
     answer = int (flo)
     return answer
 ```
+
+<br><br><br>
+
+Python에서는 &&, || 연산자 대신 and, or 사용한다.
+
+
