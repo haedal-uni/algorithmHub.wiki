@@ -49,7 +49,7 @@ def solution(n):
 
 Python에서는 &&, || 연산자 대신 and, or 사용한다.
 
-contains 대신 for ~ in을 사용하면 될 것 같다.
+contains 대신 if ~ in을 사용하면 될 것 같다.
 ```py
 if 'hello' in 'hello world':
     print('wow')
