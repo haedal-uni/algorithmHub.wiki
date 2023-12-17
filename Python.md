@@ -20,6 +20,14 @@ def solution(flo):
     return answer
 ```
 
+<br>
+
+정수 → 문자열
+```py
+def solution(n):
+    return str(n)
+```
+
 <br><br><br>
 
 Python에서는 &&, || 연산자 대신 and, or 사용한다.
