@@ -19,6 +19,14 @@ name = ['a','b']
 
 name[-1] # 'b' 
 ```
+
+```py
+def solution(my_string, n):
+    return my_string[-n:]
+
+def solution(my_string, n):     
+    return my_string[len(my_string)-n:]
+```
 <br><br><br>
 
 실수 → 정수
