@@ -55,7 +55,7 @@ if 'hello' in 'hello world':
     print('wow')
 ```
 
-java에서 lastIndexOf가 python에서는 rindex()
+java에서 `lastIndexOf()`가 python에서는 `rindex()`
 
 - `find()` 메서드 - 지정 문자열 처음 위치 (없을 시, -1반환)
 - `index()` 메서드 - 지정 문자열 처음 위치 (없을 시, Exception 반환)
