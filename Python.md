@@ -1,3 +1,34 @@
+```py
+# 한 단어 입력
+A = int(input())
+
+
+
+# 한 줄 입력
+# input = 54321
+print( sum(map(int, input())) ) # 15
+
+
+
+# 한 줄 입력 - 구분자, 띄어쓰기 포함
+# splits at space
+A, B = map(int, input().split())
+
+# splits at comma
+A, B = map(int, input().split(','))
+
+print(A + B)
+
+
+
+# 두 줄 입력
+A = int(input())
+B = int(input())
+
+print(A + B)
+```
+
+
 `시퀀스[start:stop:step]`
 
 - start : 시작 인덱스 (생략하면 기본값은 0)    
