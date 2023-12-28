@@ -27,7 +27,9 @@ B = int(input())
 
 print(A + B)
 ```
+![image](https://github.com/haedal-uni/algorithmHub/assets/74857364/a29613ad-9128-4f59-8004-56688bf1e64f)
 
+<br>
 
 `시퀀스[start:stop:step]`
 
