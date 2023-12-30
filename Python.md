@@ -94,3 +94,16 @@ java에서 `lastIndexOf()`가 python에서는 `rindex()`
 - `index()` 메서드 - 지정 문자열 처음 위치 (없을 시, Exception 반환)
 - `rfind()` 메서드 - 지정 문자열 끝 위치 (없을 시, -1반환)
 - `rindex()` 메서드 - 지정 문자열 끝 위치 (없을 시, Exception 반환)
+
+<br><br>
+
+문자열을 숫자로 정렬하고 싶을 때
+```py
+def solution(s):
+    answer = s.split(" ")
+    answer.sort(key=int)
+    return answer[0] + " " + answer[-1]
+
+
+print(solution("-1 -2 -3 -4"))
+```
