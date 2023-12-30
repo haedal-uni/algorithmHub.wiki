@@ -31,7 +31,7 @@ print(A + B)
 
 <br><br>
 
-`시퀀스[start:stop:step]`
+### `시퀀스[start:stop:step]`
 
 - start : 시작 인덱스 (생략하면 기본값은 0)    
 - stop : 끝 인덱스 (생략하면 기본값은 시퀀스의 길이)
@@ -80,7 +80,7 @@ def solution(n):
 
 <br><br><br>
 
-Python에서는 &&, || 연산자 대신 and, or 사용한다.
+### Python에서는 &&, || 연산자 대신 and, or 사용한다.
 
 contains 대신 if ~ in을 사용하면 될 것 같다.
 ```py
@@ -95,9 +95,9 @@ java에서 `lastIndexOf()`가 python에서는 `rindex()`
 - `rfind()` 메서드 - 지정 문자열 끝 위치 (없을 시, -1반환)
 - `rindex()` 메서드 - 지정 문자열 끝 위치 (없을 시, Exception 반환)
 
-<br><br>
+<br><br><br>
 
-문자열을 숫자로 정렬하고 싶을 때
+### 문자열을 숫자로 정렬하고 싶을 때
 ```py
 def solution(s):
     answer = s.split(" ")
