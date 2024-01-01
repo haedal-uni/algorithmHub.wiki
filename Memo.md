@@ -166,3 +166,24 @@ Integer인 경우 `reomve(delete_list[i])`로 하게 되면 index로 파악을 �
 <br><br>
 
 `int[][] array = {{1, 2, 3}, {4, 5, 6}};`
+
+<br><br><br>
+
+### 특정 값 개수 세기
+반복문을 사용하면 아래와 같이 사용할 것이다.     
+
+```java
+int cnt = 0;
+
+for(int i : arr){
+	if(i == 1){
+    	cnt++;
+    }
+}
+
+```
+그러나 `Collections.frequency` 메서드를 사용하면 아래와 같이 작성할 수 있다.
+
+```java
+int cnt = Collections.frequency(Arrays.asList(arr, 1);
+```
