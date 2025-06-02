@@ -38,6 +38,14 @@ BufferedWriter를 통해 선언 후, System.out.println()이 아닌 bw.write()�
 
 <br><br>
 
+### EOF
+```java
+String line = br.readLine();
+if(line == null) break;
+```
+
+<br><br>
+
 ### Stack
 ```java
 Stack<Integer> s = new Stack<>();
