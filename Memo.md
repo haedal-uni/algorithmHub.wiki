@@ -1,3 +1,10 @@
+### 소수점
+```java
+sb.append(String.format("%.2f\n", z));
+```
+
+<br><br><br>
+
 ### 제곱근
 ```java
 import java.lang.Math;
